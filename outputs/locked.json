@@ -1,0 +1,113 @@
+{
+  "locked_at": "2026-12-27T01:01:29",
+  "fitted_on": "validation only, n = 1001",
+  "cost_fn": 10.0,
+  "cost_fp": 1.0,
+  "protocol_sha256": "c24ffc7e7b9a6829315a713f7548ac5043c73c29e9933a723ff08de5877b2be3",
+  "systems": {
+    "r02_full_s42": {
+      "T": 1.0157,
+      "tau": 0.09,
+      "checkpoint_sha256": "a555ad86f0dc62a955f375aab3ee3efa7b5aaee5547146528cbdcc9da93a9e09"
+    },
+    "r02_full_s43": {
+      "T": 1.3739,
+      "tau": 0.07,
+      "checkpoint_sha256": "9b82d668e50d22b839bf378f3e255788831b9667a16660e4af6ddfb0e3349074"
+    },
+    "r02_full_s44": {
+      "T": 1.1369,
+      "tau": 0.07,
+      "checkpoint_sha256": "e7bd39036903f7e11750b91d7aee7ea43dca9e90f85bd84d24fceb2b2014c4b4"
+    },
+    "r02_full_s45": {
+      "T": 1.3625,
+      "tau": 0.07,
+      "checkpoint_sha256": "d16919ca2cdcae60fa810278fcdeac4596e1e6e9df5335b634d4cda8ff3ee7f6"
+    },
+    "r02_full_s46": {
+      "T": 1.079,
+      "tau": 0.1,
+      "checkpoint_sha256": "576856f3ad1a9a4d470e53a7fe8de4b889cc524eab418a8a78d077d6d9d889bc"
+    },
+    "a1_no_clinical_s42": {
+      "T": 1.5477,
+      "tau": 0.09,
+      "checkpoint_sha256": "f8458bbfb597cd81f0c18de24e4fdd90becd005817d34108463c7e28cecc490e"
+    },
+    "a1_no_clinical_s43": {
+      "T": 1.3508,
+      "tau": 0.11,
+      "checkpoint_sha256": "0d4177ba4b65bf3653761b228971661e518dd0ba2ad0af8c9e2bf9f4f51ee973"
+    },
+    "a1_no_clinical_s44": {
+      "T": 1.2041,
+      "tau": 0.16,
+      "checkpoint_sha256": "da9ebaf45a8f5924a0aee51946a994f5e1e4ba803741e83261ddac7f18037d36"
+    },
+    "a1_no_clinical_s45": {
+      "T": 1.3695,
+      "tau": 0.05,
+      "checkpoint_sha256": "43b11e0eda8f119bcd87039f052eaadaf6184d7601d4ea1cb820324b86e2a277"
+    },
+    "a1_no_clinical_s46": {
+      "T": 1.3913,
+      "tau": 0.21,
+      "checkpoint_sha256": "a2d0f43d461ca0e1f1d32756baf867f4310f01d94b1556f124c8f95e15f65aeb"
+    },
+    "a2_no_class_weights_s42": {
+      "T": 1.5554,
+      "tau": 0.15,
+      "checkpoint_sha256": "b874a08b31a556aa12f2418a13238deefd7bc8b252115093f1193a0d554d7463"
+    },
+    "a2_no_class_weights_s43": {
+      "T": 1.4903,
+      "tau": 0.05,
+      "checkpoint_sha256": "c12abf8f7d0c15612f966643ebe724fe81e5fa54ff85707e91e2576b80cdfa34"
+    },
+    "a2_no_class_weights_s44": {
+      "T": 1.4106,
+      "tau": 0.06,
+      "checkpoint_sha256": "b6e0b3d5eaa4b9fd1354cc809fcc862fbfc344aea4af38b8a8a27297c0b21ee1"
+    },
+    "a2_no_class_weights_s45": {
+      "T": 1.4039,
+      "tau": 0.07,
+      "checkpoint_sha256": "c2a68e3775653d4bdf2f702f7d576e714eb715a0ca4bc9f357c44e8c42084922"
+    },
+    "a2_no_class_weights_s46": {
+      "T": 1.5958,
+      "tau": 0.04,
+      "checkpoint_sha256": "4626ed76d62f55f07587cbe403f2f7977f292a7001b4a531b6620d2f70f4e2d3"
+    },
+    "a3_no_pretrain_s42": {
+      "T": 1.1108,
+      "tau": 0.29,
+      "checkpoint_sha256": "cc84f43b14081018855bb31fc74b1e9d176dc1a9351d7b237c9256f3da51ac21"
+    },
+    "a3_no_pretrain_s43": {
+      "T": 1.1201,
+      "tau": 0.13,
+      "checkpoint_sha256": "1a5dcc3920d76d11052c22ae218cef71cf1a81349b1807ce33c9247c4519be75"
+    },
+    "a3_no_pretrain_s44": {
+      "T": 1.1521,
+      "tau": 0.23,
+      "checkpoint_sha256": "fce4ddd2ddddac8c7793e2d5d85721d357430fa9cde2878c52358de1b5f7d638"
+    },
+    "a3_no_pretrain_s45": {
+      "T": 1.1315,
+      "tau": 0.27,
+      "checkpoint_sha256": "8392baac8605277e6366c1187577d77449c83e154187c9e7d686cc924f33fd1a"
+    },
+    "a3_no_pretrain_s46": {
+      "T": 1.0694,
+      "tau": 0.26,
+      "checkpoint_sha256": "174d7a8cb181085f04bd2749df3a8e682db18dd734f2c5dbe3ead768f0907726"
+    },
+    "b1": {
+      "T": 0.845,
+      "tau": 0.25
+    }
+  }
+}

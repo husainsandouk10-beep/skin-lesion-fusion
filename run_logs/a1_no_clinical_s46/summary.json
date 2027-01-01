@@ -1,0 +1,20 @@
+{
+  "run_name": "a1_no_clinical",
+  "model_family": "densenet_fusion",
+  "seed": 46,
+  "best_epoch": 9,
+  "epochs_ran": 12,
+  "device": "cuda",
+  "amp_dtype": "torch.bfloat16",
+  "split_sizes": {
+    "train": 8008,
+    "val": 1001,
+    "test_locked": 1002
+  },
+  "elapsed_sec": 1515.57,
+  "val_bal_acc": 0.787,
+  "val_macro_f1": 0.7104,
+  "val_rare_recall": 0.9226,
+  "val_histo_bal_acc": 0.7434,
+  "val_acc": 0.7562
+}

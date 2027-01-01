@@ -1,0 +1,30 @@
+{
+  "model": "r02_full_s44",
+  "temperature": 1.1369,
+  "photos": {
+    "Correct": {
+      "image_id": "ISIC_0024848",
+      "true": "bcc",
+      "answer": "bcc",
+      "confidence": 0.9804,
+      "second": "akiec",
+      "p_second": 0.0084
+    },
+    "Wrong": {
+      "image_id": "ISIC_0029397",
+      "true": "mel",
+      "answer": "nv",
+      "confidence": 0.9978,
+      "second": "mel",
+      "p_second": 0.0016
+    },
+    "Unclear": {
+      "image_id": "ISIC_0029653",
+      "true": "nv",
+      "answer": "nv",
+      "confidence": 0.3761,
+      "second": "bkl",
+      "p_second": 0.3761
+    }
+  }
+}

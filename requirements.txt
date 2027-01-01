@@ -1,0 +1,13 @@
+# Exact pinned library versions from the W09/W10/W11 training environment (.venv, Python 3.14, CUDA 13.2).
+# Python 3.11 or newer is needed: torch, numpy, scipy and scikit-learn do not install on 3.10.
+# Cleaned to project dependencies only (Windows-only and unrelated packages omitted for cross-platform reproduction).
+--extra-index-url https://download.pytorch.org/whl/cu132
+torch==2.15.0+cu132
+torchvision==0.29.2+cu132
+scikit-learn==1.8.0
+numpy==2.3.4
+pandas==2.3.3
+pillow==12.0.0
+PyYAML==6.0.3
+scipy==1.16.3
+matplotlib==3.10.8

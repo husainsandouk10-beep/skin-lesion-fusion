@@ -1,0 +1,39 @@
+Training a1_no_clinical | seed=42 | device=cuda | amp=True (torch.bfloat16) | train=8008, val=1001, test=1002 (LOCKED)
+  Epoch 01/15 | tr_loss=1.2914 | va_loss=0.9795 | val_bal_acc=0.6652 | val_macro_f1=0.5262
+  Epoch 02/15 | tr_loss=0.8132 | va_loss=0.8024 | val_bal_acc=0.7135 | val_macro_f1=0.6237
+  Epoch 03/15 | tr_loss=0.7082 | va_loss=0.8056 | val_bal_acc=0.6832 | val_macro_f1=0.5944
+  Epoch 04/15 | tr_loss=0.6021 | va_loss=0.8163 | val_bal_acc=0.7297 | val_macro_f1=0.5559
+  Epoch 05/15 | tr_loss=0.5480 | va_loss=0.8096 | val_bal_acc=0.7187 | val_macro_f1=0.6087
+  Epoch 06/15 | tr_loss=0.4981 | va_loss=0.8555 | val_bal_acc=0.7505 | val_macro_f1=0.6429
+  Epoch 07/15 | tr_loss=0.4515 | va_loss=0.6480 | val_bal_acc=0.7856 | val_macro_f1=0.6935
+  Epoch 08/15 | tr_loss=0.3666 | va_loss=0.7631 | val_bal_acc=0.7298 | val_macro_f1=0.6450
+  Epoch 09/15 | tr_loss=0.4078 | va_loss=0.7927 | val_bal_acc=0.7746 | val_macro_f1=0.6778
+  Epoch 10/15 | tr_loss=0.3233 | va_loss=0.6653 | val_bal_acc=0.7944 | val_macro_f1=0.6868
+  Epoch 11/15 | tr_loss=0.2978 | va_loss=0.7979 | val_bal_acc=0.7349 | val_macro_f1=0.6507
+  Epoch 12/15 | tr_loss=0.2666 | va_loss=0.8178 | val_bal_acc=0.7689 | val_macro_f1=0.7042
+  Epoch 13/15 | tr_loss=0.2495 | va_loss=0.8434 | val_bal_acc=0.8003 | val_macro_f1=0.7206
+  Epoch 14/15 | tr_loss=0.2490 | va_loss=0.6114 | val_bal_acc=0.8110 | val_macro_f1=0.7162
+  Epoch 15/15 | tr_loss=0.2309 | va_loss=0.7081 | val_bal_acc=0.8114 | val_macro_f1=0.7104
+
+=== RUN COMPLETE (VALIDATION ONLY; TEST LOCKED UNTIL W11) ===
+{
+  "run_name": "a1_no_clinical",
+  "model_family": "densenet_fusion",
+  "seed": 42,
+  "best_epoch": 15,
+  "epochs_ran": 15,
+  "device": "cuda",
+  "amp_dtype": "torch.bfloat16",
+  "split_sizes": {
+    "train": 8008,
+    "val": 1001,
+    "test_locked": 1002
+  },
+  "elapsed_sec": 1262.27,
+  "val_bal_acc": 0.8114,
+  "val_macro_f1": 0.7104,
+  "val_rare_recall": 1.0,
+  "val_histo_bal_acc": 0.7799,
+  "val_acc": 0.8082
+}
+Artifacts saved to: runs\a1_no_clinical_s42

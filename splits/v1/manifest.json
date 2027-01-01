@@ -1,0 +1,25 @@
+{
+  "metadata_csv": "data/challenge-2018-task-3-training_metadata_2026-10-09.csv",
+  "metadata_md5": "f6e5776406f1083030f76a45f813c35c",
+  "raw_rows": 10015,
+  "excluded_exact_dup_ids": [
+    "ISIC_0029861",
+    "ISIC_0029938"
+  ],
+  "excluded_w05_pair_ids": [
+    "ISIC_0030079",
+    "ISIC_0030973"
+  ],
+  "clean_rows": 10011,
+  "split_seed": 42,
+  "counts": {
+    "train": 8008,
+    "val": 1001,
+    "test_locked": 1002
+  },
+  "unique_lesions": {
+    "train": 5975,
+    "val": 747,
+    "test_locked": 748
+  }
+}

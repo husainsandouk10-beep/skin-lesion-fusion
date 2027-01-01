@@ -1,0 +1,33 @@
+Training a1_no_clinical | seed=44 | device=cuda | amp=True (torch.bfloat16) | train=8008, val=1001, test=1002 (LOCKED)
+  Epoch 01/15 | tr_loss=1.2469 | va_loss=1.0024 | val_bal_acc=0.7008 | val_macro_f1=0.6312
+  Epoch 02/15 | tr_loss=0.8187 | va_loss=0.7722 | val_bal_acc=0.7103 | val_macro_f1=0.5478
+  Epoch 03/15 | tr_loss=0.6666 | va_loss=0.7151 | val_bal_acc=0.7269 | val_macro_f1=0.5885
+  Epoch 04/15 | tr_loss=0.6123 | va_loss=0.6959 | val_bal_acc=0.7483 | val_macro_f1=0.6594
+  Epoch 05/15 | tr_loss=0.5158 | va_loss=0.6352 | val_bal_acc=0.7916 | val_macro_f1=0.6780
+  Epoch 06/15 | tr_loss=0.5052 | va_loss=0.7144 | val_bal_acc=0.7440 | val_macro_f1=0.6612
+  Epoch 07/15 | tr_loss=0.4331 | va_loss=0.7349 | val_bal_acc=0.7671 | val_macro_f1=0.6841
+  Epoch 08/15 | tr_loss=0.4119 | va_loss=0.6671 | val_bal_acc=0.7577 | val_macro_f1=0.6879
+  Early stopping triggered at epoch 8 (best epoch t*=5).
+
+=== RUN COMPLETE (VALIDATION ONLY; TEST LOCKED UNTIL W11) ===
+{
+  "run_name": "a1_no_clinical",
+  "model_family": "densenet_fusion",
+  "seed": 44,
+  "best_epoch": 5,
+  "epochs_ran": 8,
+  "device": "cuda",
+  "amp_dtype": "torch.bfloat16",
+  "split_sizes": {
+    "train": 8008,
+    "val": 1001,
+    "test_locked": 1002
+  },
+  "elapsed_sec": 703.86,
+  "val_bal_acc": 0.7916,
+  "val_macro_f1": 0.678,
+  "val_rare_recall": 1.0,
+  "val_histo_bal_acc": 0.7518,
+  "val_acc": 0.7672
+}
+Artifacts saved to: runs\a1_no_clinical_s44

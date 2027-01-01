@@ -1,0 +1,36 @@
+Training a2_no_class_weights | seed=44 | device=cuda | amp=True (torch.bfloat16) | train=8008, val=1001, test=1002 (LOCKED)
+  Epoch 01/15 | tr_loss=0.7360 | va_loss=0.5438 | val_bal_acc=0.5071 | val_macro_f1=0.5285
+  Epoch 02/15 | tr_loss=0.4931 | va_loss=0.4773 | val_bal_acc=0.6580 | val_macro_f1=0.6860
+  Epoch 03/15 | tr_loss=0.3968 | va_loss=0.4937 | val_bal_acc=0.7315 | val_macro_f1=0.6872
+  Epoch 04/15 | tr_loss=0.3291 | va_loss=0.4536 | val_bal_acc=0.7118 | val_macro_f1=0.7274
+  Epoch 05/15 | tr_loss=0.2784 | va_loss=0.4624 | val_bal_acc=0.7414 | val_macro_f1=0.7494
+  Epoch 06/15 | tr_loss=0.2518 | va_loss=0.4385 | val_bal_acc=0.7434 | val_macro_f1=0.7305
+  Epoch 07/15 | tr_loss=0.2079 | va_loss=0.4830 | val_bal_acc=0.7117 | val_macro_f1=0.7008
+  Epoch 08/15 | tr_loss=0.1971 | va_loss=0.4589 | val_bal_acc=0.7630 | val_macro_f1=0.7173
+  Epoch 09/15 | tr_loss=0.1660 | va_loss=0.4738 | val_bal_acc=0.7591 | val_macro_f1=0.7333
+  Epoch 10/15 | tr_loss=0.1385 | va_loss=0.5464 | val_bal_acc=0.7603 | val_macro_f1=0.7476
+  Epoch 11/15 | tr_loss=0.1328 | va_loss=0.5032 | val_bal_acc=0.7480 | val_macro_f1=0.7288
+  Early stopping triggered at epoch 11 (best epoch t*=8).
+
+=== RUN COMPLETE (VALIDATION ONLY; TEST LOCKED UNTIL W11) ===
+{
+  "run_name": "a2_no_class_weights",
+  "model_family": "densenet_fusion",
+  "seed": 44,
+  "best_epoch": 8,
+  "epochs_ran": 11,
+  "device": "cuda",
+  "amp_dtype": "torch.bfloat16",
+  "split_sizes": {
+    "train": 8008,
+    "val": 1001,
+    "test_locked": 1002
+  },
+  "elapsed_sec": 1053.31,
+  "val_bal_acc": 0.763,
+  "val_macro_f1": 0.7173,
+  "val_rare_recall": 0.9167,
+  "val_histo_bal_acc": 0.754,
+  "val_acc": 0.8302
+}
+Artifacts saved to: runs\a2_no_class_weights_s44

@@ -1,0 +1,52 @@
+run_name: r01_baseline_logreg
+model_family: logreg_clinical
+data:
+  data_dir: ..
+  metadata_csv: ../challenge-2018-task-3-training_metadata_2026-10-09.csv
+  image_dir: ../ISIC2018_Task3_Training_Input
+  split_dir: splits/v1
+  split_seed: 42
+  test_locked: true
+  classes:
+  - nv
+  - mel
+  - bkl
+  - bcc
+  - akiec
+  - vasc
+  - df
+  rare_classes:
+  - df
+  - vasc
+  excluded_exact_dup_ids:
+  - ISIC_0029861
+  - ISIC_0029938
+  excluded_w05_pair_ids:
+  - ISIC_0030079
+  - ISIC_0030973
+  clinical_columns:
+    numeric:
+    - age
+    categorical:
+    - sex
+    - localization
+    expected_encoded_dim: 10
+    age_zero_as_nan: true
+    numeric_imputer: median
+    categorical_fillna: unknown
+model:
+  C: 0.01
+  penalty: l2
+  solver: lbfgs
+  class_weight: balanced
+  max_iter: 1000
+  n_classes: 7
+seeds:
+- 42
+- 43
+- 44
+- 45
+- 46
+seed: 42
+output:
+  runs_dir: runs

@@ -1,0 +1,8 @@
+{
+  "r02_total_ms": 25.77,
+  "r02_model_only_ms": 20.31,
+  "b1_total_ms": 1.46,
+  "photos": 200,
+  "batch_size": 1,
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU"
+}

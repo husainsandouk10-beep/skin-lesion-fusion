@@ -1,0 +1,67 @@
+# Ablation A1: R02 with the 10 clinical features replaced by zeros. Nothing else changes.
+
+run_name: a1_no_clinical
+model_family: densenet_fusion
+
+data:
+  data_dir: ..
+  metadata_csv: ../challenge-2018-task-3-training_metadata_2026-10-09.csv
+  image_dir: ../ISIC2018_Task3_Training_Input
+  image_cache: cache   # resized train+val photos only (make_cache.py); never holds test photos
+  split_dir: splits/v1
+  split_seed: 42
+  test_locked: true
+  classes: ["nv", "mel", "bkl", "bcc", "akiec", "vasc", "df"]
+  rare_classes: ["df", "vasc"]
+  excluded_exact_dup_ids: ["ISIC_0029861", "ISIC_0029938"]
+  excluded_w05_pair_ids: ["ISIC_0030079", "ISIC_0030973"]
+  clinical_columns:
+    numeric: ["age"]
+    categorical: ["sex", "localization"]
+    expected_encoded_dim: 10
+    age_zero_as_nan: true
+    numeric_imputer: median
+    categorical_fillna: unknown
+
+preprocess:
+  image_size: 224
+  imagenet_mean: [0.485, 0.456, 0.406]
+  imagenet_std: [0.229, 0.224, 0.225]
+  aug_hflip: true
+  aug_hflip_prob: 0.5
+  aug_vflip: true
+  aug_vflip_prob: 0.5
+  aug_rot: false
+  aug_rot_degrees: 20
+
+model:
+  backbone: densenet121
+  pretrained_weights: IMAGENET1K_V1
+  cnn_in_features: 1024
+  cnn_embed_dim: 128
+  cnn_dropout: 0.2
+  mlp_hidden_dim: 64
+  mlp_out_dim: 128
+  n_classes: 7
+  clinical_mode: zeros
+
+train:
+  optimizer: AdamW
+  lr: 1.0e-4
+  weight_decay: 1.0e-4
+  betas: [0.9, 0.999]
+  eps: 1.0e-8
+  loss: class_weighted_ce
+  class_weight_mode: balanced
+  batch_size: 16
+  epochs: 15
+  early_stop_metric: val_bal_acc
+  patience: 3
+  num_workers: 0
+  precision: auto_bf16
+
+seeds: [42, 43, 44, 45, 46]
+seed: 42
+
+output:
+  runs_dir: runs

@@ -1,0 +1,17 @@
+{
+  "run_name": "r01_baseline_logreg",
+  "model_family": "logreg_clinical",
+  "seed": 42,
+  "best_epoch": 0,
+  "split_sizes": {
+    "train": 8008,
+    "val": 1001,
+    "test_locked": 1002
+  },
+  "elapsed_sec": 0.09,
+  "val_bal_acc": 0.3665,
+  "val_macro_f1": 0.1868,
+  "val_rare_recall": 0.6369,
+  "val_histo_bal_acc": 0.3483,
+  "val_acc": 0.3287
+}

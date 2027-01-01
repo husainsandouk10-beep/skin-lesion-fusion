@@ -1,0 +1,39 @@
+Training a3_no_pretrain | seed=44 | device=cuda | amp=True (torch.bfloat16) | train=8008, val=1001, test=1002 (LOCKED)
+  Epoch 01/15 | tr_loss=1.5586 | va_loss=1.3701 | val_bal_acc=0.4947 | val_macro_f1=0.3579
+  Epoch 02/15 | tr_loss=1.3044 | va_loss=1.2251 | val_bal_acc=0.5598 | val_macro_f1=0.3831
+  Epoch 03/15 | tr_loss=1.1818 | va_loss=1.2651 | val_bal_acc=0.5615 | val_macro_f1=0.4025
+  Epoch 04/15 | tr_loss=1.0978 | va_loss=1.1512 | val_bal_acc=0.5888 | val_macro_f1=0.4650
+  Epoch 05/15 | tr_loss=1.0407 | va_loss=1.1171 | val_bal_acc=0.5931 | val_macro_f1=0.4774
+  Epoch 06/15 | tr_loss=1.0187 | va_loss=1.0710 | val_bal_acc=0.6377 | val_macro_f1=0.4829
+  Epoch 07/15 | tr_loss=0.9602 | va_loss=1.0357 | val_bal_acc=0.6172 | val_macro_f1=0.4872
+  Epoch 08/15 | tr_loss=0.9555 | va_loss=1.0516 | val_bal_acc=0.6524 | val_macro_f1=0.4848
+  Epoch 09/15 | tr_loss=0.9497 | va_loss=1.0395 | val_bal_acc=0.6485 | val_macro_f1=0.5087
+  Epoch 10/15 | tr_loss=0.8762 | va_loss=0.9746 | val_bal_acc=0.6442 | val_macro_f1=0.5295
+  Epoch 11/15 | tr_loss=0.8763 | va_loss=0.9331 | val_bal_acc=0.6674 | val_macro_f1=0.5182
+  Epoch 12/15 | tr_loss=0.8739 | va_loss=0.9952 | val_bal_acc=0.6512 | val_macro_f1=0.5177
+  Epoch 13/15 | tr_loss=0.8444 | va_loss=1.0946 | val_bal_acc=0.5979 | val_macro_f1=0.4770
+  Epoch 14/15 | tr_loss=0.8502 | va_loss=1.0348 | val_bal_acc=0.6738 | val_macro_f1=0.5418
+  Epoch 15/15 | tr_loss=0.8004 | va_loss=1.0116 | val_bal_acc=0.6879 | val_macro_f1=0.5497
+
+=== RUN COMPLETE (VALIDATION ONLY; TEST LOCKED UNTIL W11) ===
+{
+  "run_name": "a3_no_pretrain",
+  "model_family": "densenet_fusion",
+  "seed": 44,
+  "best_epoch": 15,
+  "epochs_ran": 15,
+  "device": "cuda",
+  "amp_dtype": "torch.bfloat16",
+  "split_sizes": {
+    "train": 8008,
+    "val": 1001,
+    "test_locked": 1002
+  },
+  "elapsed_sec": 1556.11,
+  "val_bal_acc": 0.6879,
+  "val_macro_f1": 0.5497,
+  "val_rare_recall": 0.756,
+  "val_histo_bal_acc": 0.612,
+  "val_acc": 0.7033
+}
+Artifacts saved to: runs\a3_no_pretrain_s44
